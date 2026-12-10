@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T23:33:15+08:00",
+  "updated_at": "2026-12-10T13:58:07+08:00",
   "unit": "CNY per 1000 FE",
   "server_scope": "赛季服 (SS14 塔罗斯的困兽)",
   "qiandao": {
@@ -10,18 +10,13 @@
     "last_success_at": "2026-10-30T14:20:28+08:00"
   },
   "dd373": {
-    "min_listing": 0.99,
+    "min_listing": 1.0,
     "mainstream": 1.1,
     "buyback": null,
     "stale": false,
-    "last_success_at": "2026-12-09T23:33:15+08:00"
+    "last_success_at": "2026-12-10T13:58:07+08:00"
   },
   "daily": [
-    {
-      "date": "2026-12-02",
-      "price_cny_per_1000": 1.24,
-      "source": "dd373"
-    },
     {
       "date": "2026-12-03",
       "price_cny_per_1000": 1.17,
@@ -44,12 +39,17 @@
     },
     {
       "date": "2026-12-07",
-      "price_cny_per_1000": 1.1,
+      "price_cny_per_1000": 1.09,
       "source": "dd373"
     },
     {
       "date": "2026-12-08",
       "price_cny_per_1000": 1.06,
+      "source": "dd373"
+    },
+    {
+      "date": "2026-12-09",
+      "price_cny_per_1000": 1.03,
       "source": "dd373"
     }
   ],
@@ -59,9 +59,6 @@
       "通道2 镜像接口(api.qiandao.cn): ValueError: 被千岛 WAF 拦截 (HTTP 405)，非浏览器指纹的直连请求被拒绝",
       "通道3 Playwright渲染: ValueError: 渲染页未提取到价格（可能被 WAF 拦截或需登录选服）"
     ],
-    "dd373": [
-      "通道1 列表页直抓: ValueError: 列表页未解析到任何挂单",
-      "通道2 分页URL变体: ValueError: 列表页未解析到任何挂单"
-    ]
+    "dd373": []
   }
 }
