@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:23:27+08:00",
+  "updated_at": "2026-12-18T00:50:02+08:00",
   "unit": "CNY per 1000 FE",
   "server_scope": "赛季服 (SS14 塔罗斯的困兽)",
   "qiandao": {
@@ -10,18 +10,13 @@
     "last_success_at": "2026-10-30T14:20:28+08:00"
   },
   "dd373": {
-    "min_listing": 0.92,
+    "min_listing": 0.95,
     "mainstream": 1.1,
     "buyback": null,
     "stale": false,
-    "last_success_at": "2026-12-17T18:23:27+08:00"
+    "last_success_at": "2026-12-18T00:50:02+08:00"
   },
   "daily": [
-    {
-      "date": "2026-12-10",
-      "price_cny_per_1000": 1.02,
-      "source": "dd373"
-    },
     {
       "date": "2026-12-11",
       "price_cny_per_1000": 0.97,
@@ -49,6 +44,11 @@
     },
     {
       "date": "2026-12-16",
+      "price_cny_per_1000": 0.98,
+      "source": "dd373"
+    },
+    {
+      "date": "2026-12-17",
       "price_cny_per_1000": 0.98,
       "source": "dd373"
     }
